@@ -1,0 +1,25 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "Harry Potter"
+    },
+    {
+      "id": "2",
+      "title": "The Great Gatsby"
+    },
+    {
+      "id": "3",
+      "title": "Clean Code"
+    },
+    {
+      "id": "bbc0",
+      "title": "cdcvs "
+    },
+    {
+      "id": "5243",
+      "title": "tuấn"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
